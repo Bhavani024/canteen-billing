@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Geetanjali canteen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h2>Geetanjali canteen</h2>
+
+    <form id="orderForm">
+      <label for="studentName">Student name</label>
+      <input type="text" id="studentName" placeholder="Enter student name">
+
+      <div class="header-row">
+        <span>Item</span>
+        <span>Qty</span>
+      </div>
+
+      <div id="menuList"></div>
+
+      <p id="error" class="error"></p>
+      <button type="submit">Generate bill</button>
+    </form>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
